@@ -118,7 +118,7 @@ Make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/expertX221/LifeTwin-AI
+git clone https://github.com/expertX221/LifeTwin-AI/
 ```
 
 Navigate into the project directory:
