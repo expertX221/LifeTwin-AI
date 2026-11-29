@@ -1,13 +1,17 @@
 # 🧬 LifeTwin AI
-### Your Body. Your Data. My Intelligence.
+### Your Body. Your Data. Our Intelligence.
 
- **Live Demo:** Experience Life-Twin AI here: https://life-twin.onrender.com/
+**Live Demo:** Experience LifeTwin AI : https://life-twin.onrender.com/
 
-**LifeTwin AI** is an AI-powered personal health intelligence platform designed to transform health data into meaningful insights. By combining wearable data, IoT telemetry, lifestyle tracking, interactive 3D digital-twin visualizations, and AI-assisted analysis, LifeTwin AI helps users better understand their bodies and make informed lifestyle decisions.
+**Developed By: THE CONSORTIUM**
+
+LifeTwin AI is an AI-powered personal health intelligence platform designed to transform health data into meaningful insights. By combining wearable data, IoT telemetry, lifestyle tracking, interactive 3D digital-twin visualizations, and AI-assisted analysis, LifeTwin AI helps users better understand their bodies and make informed lifestyle decisions.
+
+Built by **THE CONSORTIUM**, LifeTwin AI brings together Artificial Intelligence, IoT, healthcare technology, and 3D visualization to create a smarter and more interactive approach to personal health monitoring.
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 - **Personal Health Dashboard** – View health information, activity summaries, and wellness insights in one place.
 - **Lifestyle Tracking** – Monitor daily activities and lifestyle-related information.
@@ -20,7 +24,7 @@
 
 ---
 
-## 🖥️ Technology Stack
+##  Technology Stack
 
 | Category | Technologies |
 |---|---|
@@ -35,7 +39,7 @@
 
 ---
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 LifeTwin AI combines multiple technologies to create an integrated personal health intelligence experience.
 
@@ -69,14 +73,19 @@ LifeTwin AI combines multiple technologies to create an integrated personal heal
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
-LifeTwin-AI/
+Life-Twin-/
 │
 ├── public/
 ├── src/
-│   └── components/
+│   ├── assets/
+│   ├── components/
+│   ├── context/
+│   ├── lib/
+│   ├── pages/
+│   └── types/
 │
 ├── server/
 │   ├── analytics.ts
@@ -89,13 +98,12 @@ LifeTwin-AI/
 ├── package-lock.json
 ├── server.ts
 ├── tsconfig.json
-├── vite.config.ts
-└── README.md
+└── vite.config.ts
 ```
 
 ---
 
-## ⚙️ Getting Started
+##Getting Started
 
 Follow these steps to run LifeTwin AI locally.
 
@@ -110,13 +118,13 @@ Make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/expertX221/LifeTwin-AI
+git clone https://github.com/expertX221/LifeTwin-AI/
 ```
 
 Navigate into the project directory:
 
 ```bash
-cd LifeTwin-AI
+cd Life-Twin-
 ```
 
 ### 2. Install Dependencies
@@ -135,10 +143,11 @@ cp .env.example .env
 
 Open `.env` and configure the required credentials.
 
-For example:
+Example:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
+APP_URL=your_app_url
 ```
 
 Add other configuration values only when the corresponding integrations are enabled.
@@ -168,7 +177,7 @@ Refer to `.env.example` for the supported configuration keys.
 
 ---
 
-## 🛠️ Build & Production
+## Build & Production
 
 To create a production build:
 
@@ -199,21 +208,23 @@ Actual integration availability depends on the required credentials, device conf
 
 ---
 
-## 🔮 Project Vision
+##  Our Vision
 
-The vision behind LifeTwin AI is to make personal health data more understandable, interactive, and useful.
+We believe personal health data should be more than numbers, charts, and statistics.
 
-By bringing together wearable technology, IoT devices, artificial intelligence, and 3D digital-twin visualization, the platform aims to create a more connected and personalized approach to understanding health and wellness.
+Our vision with LifeTwin AI is to make health information more understandable, interactive, and meaningful through the power of Artificial Intelligence, IoT, wearable technology, and 3D digital-twin visualization.
+
+By bringing these technologies together, **THE CONSORTIUM** aims to create a smarter and more connected approach to understanding personal health and wellness.
 
 ---
 
-## ⚠️ Medical Disclaimer
+## Medical Disclaimer
 
 LifeTwin AI is intended for informational and wellness purposes only. AI-generated insights and visualizations are not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-## 👨‍💻 Contributing
+##  Contributing
 
 Contributions, ideas, and suggestions are welcome.
 
@@ -226,28 +237,28 @@ If you would like to contribute:
 
 ---
 
-👨‍💻 Created & Developed By
+##  Developed By
 
-IRFAN SHAIK
-Creator and Developer of LifeTwin AI.
+# THE CONSORTIUM
 
-LifeTwin AI was conceptualized and developed by Irfan Shaik with the vision of combining Artificial Intelligence, wearable technology, IoT, and interactive 3D digital-twin visualization to make personal health data more meaningful and accessible.
+**The Team Behind LifeTwin AI**
 
-Connect With Me
+LifeTwin AI is conceptualized and developed by **THE CONSORTIUM**, a team focused on exploring the possibilities of Artificial Intelligence, healthcare technology, IoT, and interactive 3D visualization.
 
-GitHub: 👨‍💻 Created & Developed By
+Our goal is to transform complex personal health data into meaningful insights and build technology that empowers individuals to better understand their bodies.
 
-IRFAN SHAIK
+**Project:** LifeTwin AI  
+**Development Team:** THE CONSORTIUM  
+**Project Category:** AI | Healthcare Technology | IoT | Digital Twin
 
-Creator and Developer of LifeTwin AI.
-
-LifeTwin AI was conceptualized and developed by Irfan Shaik with the vision of combining Artificial Intelligence, wearable technology, IoT, and interactive 3D digital-twin visualization to make personal health data more meaningful and accessible.
-
-Connect With Me
-
-GitHub: https://github.com/irfanshaik2812
-
+### Connect With
 
 ---
 
-**LifeTwin AI — Understand Your Body. Visualize Your Health. Empower Your Future.**
+<p align="center">
+
+**🧬 LIFETWIN AI**
+
+*Understand Your Body. Visualize Your Health. Empower Your Future.*
+
+**Proudly Built by THE CONSORTIUM **
