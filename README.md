@@ -1,7 +1,7 @@
 # 🧬 LifeTwin AI
 ### Your Body. Your Data. Our Intelligence.
 
-**Live Demo:** Experience LifeTwin AI : https://life-twin.onrender.com/
+**Live Demo:** Experience LifeTwin AI : https://twinlife-q6br.onrender.com/
 
 **Developed By: THE CONSORTIUM**
 
